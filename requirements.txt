@@ -1,0 +1,10 @@
+# 1. 라이브러리 목록 파일 생성
+%%writefile requirements.txt
+gradio
+pandas
+plotly
+requests
+xmltodict
+
+# 2. 메인 실행 파일 생성 (이전에 작성한 최종 코드를 서버용으로 저장)
+# (주의: 코랩 화면에 긴 코드가 app.py라는 파일로 저장됩니다.)
