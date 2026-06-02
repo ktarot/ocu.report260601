@@ -205,4 +205,4 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
     demo.load(fn=process_dashboard, inputs=[mode_radio, sub_filter_check, grade_check, subject_select, metric_radio], outputs=[plot_line, plot_bar, data_view])
 
 print("🚀 [BLOCK 5] 웹 구동 시작 (공개 링크 생성)")
-demo.launch(share=True, debug=True)
+demo.launch()
